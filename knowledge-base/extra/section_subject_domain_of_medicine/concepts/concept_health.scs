@@ -1,0 +1,19 @@
+concept_health
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [здоровье]
+    (* <- lang_ru;; *);
+    [health]
+    (* <- lang_en;; *);
+
+<= nrel_inclusion:
+    concept_condition
+    (* => nrel_main_idtf:
+            [состояние]
+            (* <- lang_ru;; *);;
+    *);
+
+=> nrel_note:
+    [Состояние физического, психического и социального благополучия человека.]
+    (* <- lang_ru;; *);;

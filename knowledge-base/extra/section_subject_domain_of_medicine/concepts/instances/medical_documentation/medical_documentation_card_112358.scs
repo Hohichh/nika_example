@@ -1,0 +1,6 @@
+medical_documentation_card_112358
+<- concept_medical_documentation;
+
+=> nrel_main_idtf:
+    [Медицинская карта № 112358]
+    (* <- lang_ru;; *);;

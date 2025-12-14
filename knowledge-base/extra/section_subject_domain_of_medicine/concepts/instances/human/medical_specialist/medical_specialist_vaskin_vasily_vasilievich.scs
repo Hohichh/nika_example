@@ -1,0 +1,105 @@
+medical_specialist_vaskin_vasily_vasilievich
+<- concept_medical_specialist;
+
+=> nrel_main_idtf:
+    [Васькин Василий Васильевич]
+    (* <- lang_ru;; *);
+
+=> nrel_specialization:
+    therapeutics; 
+
+=> nrel_work_experience:
+    [25 лет]
+    (* <- lang_ru;; *);
+
+=> nrel_work_place:
+    [Городская поликлиника №5] 
+    (* <- lang_ru;; *);
+
+=> nrel_health:
+vaskin_vasily_vasilevich_physical_health_condition
+    (*  
+        <-physical_health;;
+        
+        =>nrel_main_idtf:
+            [Состояние физического здоровья В.В.Васькина]
+            (*<-lang_ru;;*);;
+            
+        <- good(*
+                <-quality(*
+                    =>nrel_main_idtf:
+                    [качество]
+                    (*<-lang_ru;;*);;
+                *);;
+
+                =>nrel_idtf:
+                ["хорошее"]
+                (*<-lang_ru;;*);;
+            *);;
+
+        =>nrel_note:
+            [Жив, здоров.]
+            (*<-lang_ru;;*);;
+        
+
+    *);
+
+    vaskin_vasily_vasilevich_mental_health_condition
+    (*
+        <- mental_health;;
+        
+        =>nrel_main_idtf:
+            [Состояние психического здоровья В.В.Васькина]
+            (*<-lang_ru;;*);;
+            
+        <- good(*
+                <-quality(*
+                    =>nrel_main_idtf:
+                    [качество]
+                    (*<-lang_ru;;*);;
+                *);;
+
+                =>nrel_idtf:
+                ["хорошее"]
+                (*<-lang_ru;;*);;
+            *);;
+
+        =>nrel_note:
+            [Доволен жизнью, психически благополучен. Проф.выгарания не наблюдается]
+            (*<-lang_ru;;*);;
+        
+    *);
+
+=> nrel_performs_medical_observation:
+    observed_patients
+    (*
+        =>nrel_main_idtf:
+        [наблюдаемые пациенты]
+        (*<- lang_ru;;*);;
+
+        -> rrel_patient_1: patient_ivanov_petr_sergeevich;; 
+    *);;
+
+nrel_specialization
+<-sc_node_norole_relation;
+    => nrel_main_idtf:
+    [специализация]
+    (*<-lang_ru;;*);;
+
+nrel_work_experience
+<-sc_node_norole_relation;
+    => nrel_main_idtf:
+    [рабочий стаж]
+    (*<-lang_ru;;*);;
+
+nrel_work_place
+<-sc_node_norole_relation;
+=> nrel_main_idtf:
+    [место работы]
+    (*<-lang_ru;;*);;
+
+nrel_performs_medical_observation
+<-sc_node_norole_relation;
+=> nrel_main_idtf:
+    [производит медицинское наблюдение]
+    (*<-lang_ru;;*);;

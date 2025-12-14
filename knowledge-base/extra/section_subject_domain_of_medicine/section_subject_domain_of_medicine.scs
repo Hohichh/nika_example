@@ -1,0 +1,183 @@
+section_subject_domain_of_medicine
+=> nrel_main_idtf:
+	[Раздел. Предметная область медицины]
+  (* <- lang_ru;; *);
+	[Section. Subject domain of medicine]
+  (* <- lang_en;; *);
+
+<= nrel_section_decomposition:
+	{
+		section_subject_domain_of_preventive_medicine
+		(*
+			=> nrel_main_idtf:
+				[Раздел. Предметная область профилактической медицины]
+				(* <- lang_ru;; *);;
+		*);
+		section_subject_domain_of_clinical_medicine
+		(*
+			=> nrel_main_idtf:
+				[Раздел. Предметная область клинической медицины]
+				(* <- lang_ru;; *);;
+		*);
+		section_subject_domain_of_pharmacology
+		(*
+			=> nrel_main_idtf:
+				[Раздел. Предметная область фармакологии]
+				(* <- lang_ru;; *);;
+		*);
+		section_subject_domain_of_special_medical_fields
+		(*
+			=> nrel_main_idtf:
+				[Раздел. Предметная область специальных областей медицины]
+				(* <- lang_ru;; *);;
+		*);
+		section_subject_domain_of_theoretical_medicine
+		(*
+			=> nrel_main_idtf:
+				[Раздел. Предметная область теоретической медицины]
+				(* <- lang_ru;; *);;
+		*);
+		section_subject_domain_of_practical_medicine
+		(*
+			=> nrel_main_idtf:
+				[Раздел. Предметная область практической медицины]
+				(* <- lang_ru;; *);;
+		*);
+		section_subject_domain_of_evidence_based_medicine
+		(*
+			=> nrel_main_idtf:
+				[Раздел. Предметная область доказательной медицины]
+				(* <- lang_ru;; *);;
+		*);
+		section_subject_domain_of_traditional_medicine
+		(*
+			=> nrel_main_idtf:
+				[Раздел. Предметная область народной медицины]
+				(* <- lang_ru;; *);;
+		*)
+	};
+
+<- non_atomic_section;;
+
+section_subject_domain_of_medicine = [*
+    subject_domain_of_medicine
+    <- sc_node_struct;
+    => nrel_main_idtf:
+      [Предметная область медицины] (* <- lang_ru;; *);
+      [Subject domain of medicine] (* <- lang_en;; *);
+    <- subject_domain;
+
+    => nrel_private_subject_domain:
+	subject_domain_of_preventive_medicine
+	(*
+		=> nrel_main_idtf:
+			[Предметная область профилактической медицины]
+			(* <- lang_ru;; *);;
+	*);
+	subject_domain_of_clinical_medicine
+	(*
+		=> nrel_main_idtf:
+			[Предметная область клинической медицины]
+			(* <- lang_ru;; *);;
+	*);
+	subject_domain_of_pharmacology
+	(*
+		=> nrel_main_idtf:
+			[Предметная область фармакологии]
+			(* <- lang_ru;; *);;
+	*);
+	subject_domain_of_special_medical_fields
+	(*
+		=> nrel_main_idtf:
+			[Предметная область специальных областей медицины]
+			(* <- lang_ru;; *);;
+	*);
+	subject_domain_of_theoretical_medicine
+	(*
+		=> nrel_main_idtf:
+			[Предметная область теоретической медицины]
+			(* <- lang_ru;; *);;
+	*);
+	subject_domain_of_practical_medicine
+	(*
+		=> nrel_main_idtf:
+			[Предметная область практической медицины]
+			(* <- lang_ru;; *);;
+	*);
+	subject_domain_of_evidence_based_medicine
+	(*
+		=> nrel_main_idtf:
+			[Предметная область доказательной медицины]
+			(* <- lang_ru;; *);;
+	*);
+	subject_domain_of_traditional_medicine
+	(*
+		=> nrel_main_idtf:
+			[Предметная область народной медицины]
+			(* <- lang_ru;; *);;  
+	*);
+    
+    -> rrel_maximum_studied_object_class:
+      concept_medicine;
+      concept_medical_study;
+      concept_medical_literature;
+      concept_human;
+
+    -> rrel_not_maximum_studied_object_class:
+      concept_medical_theory; //система знаний в области медицины
+      concept_medical_practice; //практические методы реализации знаний
+      concept_medical_equipment;
+      concept_medical_specialist;
+      concept_medical_organisation;
+      concept_medical_service;
+      concept_medical_field;
+      concept_medical_condition;
+      concept_health;
+      concept_patient;
+      concept_medical_documentation; 
+
+
+    -> rrel_explored_relation:
+      nrel_is_documented; //patient,procedure,cond,org etc .. medical_documentation
+      nrel_uses_medical_equipment; //med_specialist .. equipment
+      nrel_health; //human .. health
+      nrel_learns_medical_theory; //spec .. theory
+      nrel_applies_medical_practice; //spec .. practice
+      nrel_has_medical_condition; //human .. medical_condition
+      nrel_medical_field; //medicine .. med_field
+      nrel_provides_medical_service; //med_org .. med_service
+      nrel_subject_of_research; //med_study .. medicine
+      nrel_subject_of_literature;//med_lit .. medicine
+      nrel_medical_specialization; 
+    
+    -> rrel_explored_in_subject_subdomain_concept:
+      concept_medical_specialization;;
+  
+*];;
+
+section_subject_domain_of_medicine 
+-> rrel_key_sc_element:
+	subject_domain_of_medicine;
+	concept_medicine;
+  concept_medical_study;
+  concept_medical_literature;
+  concept_medical_theory; 
+  concept_medical_practice; 
+  concept_medical_equipment;
+  concept_medical_specialist;
+  concept_medical_organisation;
+  concept_medical_service;
+  concept_medical_field;
+  concept_medical_condition;
+  concept_health;
+  concept_patient;
+  concept_medical_documentation;
+  nrel_is_documented; 
+  nrel_uses_medical_equipment; 
+  nrel_health; 
+  nrel_learns_medical_theory; 
+  nrel_applies_medical_practice; 
+  nrel_has_medical_condition; 
+  nrel_medical_field; 
+  nrel_provides_medical_service;; 
+	

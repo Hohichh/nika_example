@@ -1,0 +1,7 @@
+{
+    "version": 20200513,
+    "zip-command": "zip subject_domain_medice.zip subject_domain_medice\/app.json subject_domain_medice\/entities\/*.json subject_domain_medice\/intents\/*.json subject_domain_medice\/traits\/*.json subject_domain_medice\/utterances\/*.json subject_domain_medice\/composer\/*.json",
+    "name": "subject_domain_medice",
+    "lang": "ru",
+    "timezone": "America\/Los_Angeles"
+}

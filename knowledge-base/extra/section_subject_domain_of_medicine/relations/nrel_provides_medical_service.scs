@@ -1,0 +1,48 @@
+nrel_provides_medical_service
+<- sc_node_norole_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+
+=> nrel_main_idtf:
+    [оказывает медицинскую услугу]
+    (* <- lang_ru;; *);
+    [provides medical service]
+    (* <- lang_en;; *);
+
+=> nrel_first_domain: concept_medical_organisation;
+=> nrel_second_domain: concept_medical_service;
+
+=> nrel_definitional_domain:
+    ...
+    (*
+        <= nrel_combination: {
+            concept_medical_organisation;
+            concept_medical_service
+        };;
+    *);
+
+<- rrel_key_sc_element:
+    ...
+    (*
+        => nrel_main_idtf:
+            [Опр. (оказывает медицинскую услугу)]
+            (* <- lang_ru;; *);;
+        <- definition;;
+            <= nrel_sc_text_translation:
+                ...
+                (*
+                -> rrel_example:
+                    [«Оказывает медицинскую услугу» – бинарное ориентированное отношение,
+                     связывающее медицинскую организацию и множество медицинских услуг,
+                     которые она предоставляет.]
+                    (* <- lang_ru;; *);;
+                *);;
+            <= nrel_using_constants: {
+                concept_medical_organisation;
+                concept_medical_service
+            };;
+    *);;

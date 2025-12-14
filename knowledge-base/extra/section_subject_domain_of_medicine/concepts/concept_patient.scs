@@ -1,0 +1,18 @@
+concept_patient
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [пациент]
+    (* <- lang_ru;; *);
+    [patient]
+    (* <- lang_en;; *);
+
+<= nrel_inclusion:
+    concept_human;
+
+=> nrel_note:
+    [Человек, находящийся под медицинским наблюдением или получающий медицинскую помощь, лечение или диагностику.]
+    (* <- lang_ru;; *);
+
+=> nrel_is_documented_with:
+    concept_medical_documentation;;

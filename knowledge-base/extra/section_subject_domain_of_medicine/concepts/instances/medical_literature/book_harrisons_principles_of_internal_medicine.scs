@@ -1,0 +1,111 @@
+book_harrisons_principles_of_internal_medicine
+<- concept_medical_literature;
+<- concept_textbook(*
+    <-sc_node_class;;
+    
+    =>nrel_main_idtf:
+    [учебник]
+    (*<-lang_ru;;*);;
+*); 
+
+=> nrel_main_idtf:
+    [Внутренние болезни по Тинсли Р. Харрисону]
+    (* <- lang_ru;; *);
+    [Harrison's Principles of Internal Medicine]
+    (* <- lang_en;; *);
+
+=> nrel_subject_of_literature:
+    therapeutics(*
+        => nrel_main_idtf:
+        [терапия]
+        (* <- lang_ru;; *);;
+    *);
+
+=> nrel_authorship:
+    [Международный коллектив авторов. Учебник является мультиавторским трудом, редактируемым ведущими специалистами в своих областях. Состав редакторов меняется с выходом новых изданий.]
+    (* <- lang_ru;; *);
+
+=> nrel_founder_editor:
+    [Тинсли Рэндольф Харрисон (Tinsley Randolph Harrison) — американский врач и учёный, под редакцией которого вышло первое издание книги.]
+    (* <- lang_ru;; *);
+
+=> nrel_publisher:
+    [McGraw-Hill Education]
+    (* <- lang_en;; *);
+
+=> nrel_first_publication_date:
+    [1950 год]
+    (* <- lang_ru;; *);
+
+=> nrel_edition_info:
+    [Книга регулярно переиздается каждые 3-4 года с полным обновлением информации в соответствии с последними научными данными. На данный момент существует более 20 изданий.]
+    (* <- lang_ru;; *);
+
+=> nrel_target_audience:
+    [Студенты старших курсов медицинских вузов, врачи-интерны и ординаторы (резиденты), практикующие врачи-терапевты и специалисты смежных областей.]
+    (* <- lang_ru;; *);
+
+=> nrel_content_structure:
+    [Состоит из двух основных частей. Первая часть посвящена общим принципам медицины, кардинальным проявлениям болезней и подходам к дифференциальной диагностике. Вторая часть подробно рассматривает этиологию, патогенез, клинику, диагностику и лечение заболеваний по системам органов (кардиология, пульмонология, гастроэнтерология и т.д.).]
+    (* <- lang_ru;; *);
+
+=> nrel_scientific_impact:
+    [Считается одним из "золотых стандартов" и наиболее авторитетных источников знаний в области внутренних болезней во всем мире. Определяет уровень современного понимания внутренних заболеваний для нескольких поколений врачей.]
+    (* <- lang_ru;; *);;
+
+
+/* --- Описание используемых отношений --- */
+
+nrel_subject_of_literature
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [предмет литературы*]
+    (* <- lang_ru;; *);;
+
+nrel_authorship
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [авторство*]
+    (* <- lang_ru;; *);;
+
+nrel_founder_editor
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [редактор-основатель*]
+    (* <- lang_ru;; *);;
+
+nrel_publisher
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [издатель*]
+    (* <- lang_ru;; *);;
+
+nrel_first_publication_date
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [дата первой публикации*]
+    (* <- lang_ru;; *);;
+
+nrel_edition_info
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [информация об издании*]
+    (* <- lang_ru;; *);;
+
+nrel_target_audience
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [целевая аудитория*]
+    (* <- lang_ru;; *);;
+
+nrel_content_structure
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [структура содержания*]
+    (* <- lang_ru;; *);;
+
+nrel_scientific_impact
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [научное влияние*]
+    (* <- lang_ru;; *);;

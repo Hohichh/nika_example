@@ -1,0 +1,37 @@
+concept_message_about_medical_specialization
+<- sc_node_class;
+=> nrel_main_idtf:
+	[сообщение о медицинской специализации]
+	    (* <- lang_ru;; *);
+	[message about medical specialization]
+	    (* <- lang_en;; *);
+=> nrel_wit_ai_idtf:
+	[about_medical_specialization];
+<- concept_intent_possible_class;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+	    [Опр. (сообщение о медицинской специализации)]
+	        (* <- lang_ru;; *);
+	    [Def. (message about medical specialization)]
+	        (* <- lang_en;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Сообщение о медицинской специализации - атомарное сообщение, которое содержит медицинскую специализацию, информацию о которой необходимо найти.]
+			    (* <- lang_ru;; *);;
+		*);
+		...
+		(*
+		-> rrel_example: 
+			[Message about medical specialization is an atomic message that contains a medical specialization, information about which needs to be found.]
+			    (* <- lang_en;; *);;
+		*);;
+	<= nrel_using_constants:
+		{
+			concept_atomic_message
+		};;		
+	*);;

@@ -1,0 +1,39 @@
+concept_medical_field
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [область медицины]
+    (* <- lang_ru;; *);
+    [medical field]
+    (* <- lang_en;; *);
+
+=> nrel_note:
+    [Направление медицины, охватывающее общий класс задач
+     и объединяющее различные специализации области.]
+    (* <- lang_ru;; *);
+
+=> nrel_medical_specialization:
+    concept_medical_specialization
+    (*
+        => nrel_main_idtf:
+            [медицинская специализация]
+            (* <- lang_ru;; *);;
+        => nrel_note:
+            [конкретное направление внутри области медицины, 
+            обладающее собственными специфическими и глубокими аспектами 
+            как медицинской теории, так и практики, включающее уникальные знания, 
+            методы и подходы, необходимые для решения профильных задач 
+            этой специализации.]
+            (* <- lang_ru;; *);;
+    *);;
+
+nrel_medical_specialization
+<- sc_relation;
+<- binary_relation;
+<- norole_relation;
+
+=> nrel_main_idtf:
+	[медицинская специализация*]
+	(* <- lang_ru;; *);
+	[medical specialization*]
+	(* <- lang_en;; *);;

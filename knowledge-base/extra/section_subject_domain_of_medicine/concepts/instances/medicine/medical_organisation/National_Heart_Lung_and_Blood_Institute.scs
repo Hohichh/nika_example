@@ -1,0 +1,73 @@
+National_Heart_Lung_and_Blood_Institute
+
+=> nrel_main_idtf:
+    [Национальный институт сердца, лёгких и крови]
+    (* <- lang_ru;; *);
+    [National Heart, Lung, and Blood Institute]
+    (* <- lang_en;; *);
+
+=> nrel_short_idtf:
+    [NHLBI]
+    (* <- lang_en;; *);
+
+=> nrel_organization_type:
+    [Государственный научно-исследовательский институт, одно из подразделений Национальных институтов здравоохранения США (NIH).]
+    (* <- lang_ru;; *);
+
+=> nrel_foundation_year:
+    [1948 год]
+    (* <- lang_ru;; *);
+
+=> nrel_main_location:
+    [Бетесда, штат Мэриленд, США.]
+    (* <- lang_ru;; *); 
+
+=> nrel_organizational_mission:
+    [Обеспечение глобального лидерства в исследовательской, обучающей и образовательной программе для содействия профилактике и лечению заболеваний сердца, легких и крови, а также нарушений сна.]
+    (* <- lang_ru;; *);
+
+=> nrel_field_of_activity:
+    cardiology;
+    pulmonology(*
+        => nrel_main_idtf:
+            [пульмонология]
+            (* <- lang_ru;; *);;
+    *);
+    hematology(*
+        => nrel_main_idtf:
+            [гематология]
+            (* <- lang_ru;; *);;
+    *);
+
+=> nrel_part_of:
+    National_Institutes_of_Health(*
+        => nrel_main_idtf:
+            [Национальные институты здравоохранения США]
+            (* <- lang_ru;; *);
+            [National Institutes of Health]
+            (* <- lang_en;; *);;
+        => nrel_short_idtf:
+            [NIH]
+            (* <- lang_en;; *);;
+    *);;
+
+
+/* --- Описание используемых отношений --- */
+
+nrel_short_idtf
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [краткий идентификатор*]
+    (* <- lang_ru;; *);;
+
+nrel_field_of_activity
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [сфера деятельности*]
+    (* <- lang_ru;; *);;
+
+nrel_part_of
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [часть*]
+    (* <- lang_ru;; *);;

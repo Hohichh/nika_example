@@ -1,0 +1,12 @@
+medical_condition_arterial_hypertension
+<- concept_medical_condition;
+
+=> nrel_main_idtf:
+    [Артериальная гипертензия]
+    (* <- lang_ru;; *);
+    [Arterial hypertension]
+    (* <- lang_en;; *);
+
+=> nrel_note:
+    [Стойкое повышение артериального давления от 140/90 мм рт. ст. и выше. Является одним из самых распространенных заболеваний сердечно-сосудистой системы.]
+    (* <- lang_ru;; *);;

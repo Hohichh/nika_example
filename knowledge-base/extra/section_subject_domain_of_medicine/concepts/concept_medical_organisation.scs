@@ -1,0 +1,26 @@
+concept_medical_organisation
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [медицинская организация]
+    (* <- lang_ru;; *);
+    [medical organisation]
+    (* <- lang_en;; *);
+
+<= nrel_inclusion:
+    concept_organisation
+    (* => nrel_main_idtf:
+            [организация]
+            (* <- lang_ru;; *);;
+       => nrel_note:
+            [Объединение людей и ресурсов, созданное для выполнения определённых задач или предоставления услуг.]
+            (* <- lang_ru;; *);;
+    *);
+
+=> nrel_note:
+    [Организация, осуществляющая медицинскую деятельность и предоставляющая медицинские услуги населению.
+    Может включать больницы, клиники, лаборатории, центры профилактики и другие учреждения здравоохранения.]
+    (* <- lang_ru;; *);
+
+=> nrel_provides_medical_service:
+    concept_medical_service;;

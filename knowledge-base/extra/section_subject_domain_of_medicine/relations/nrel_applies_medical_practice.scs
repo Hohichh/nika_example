@@ -1,0 +1,48 @@
+nrel_applies_medical_practice
+<- sc_node_norole_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+
+=> nrel_main_idtf:
+    [применяет медицинскую практику]
+    (* <- lang_ru;; *);
+    [applies medical practice]
+    (* <- lang_en;; *);
+
+=> nrel_first_domain: concept_medical_specialist;
+=> nrel_second_domain: concept_medical_practice;
+
+=> nrel_definitional_domain:
+    ...
+    (*
+        <= nrel_combination: {
+            concept_medical_specialist;
+            concept_medical_practice
+        };;
+    *);
+
+<- rrel_key_sc_element:
+    ...
+    (*
+        => nrel_main_idtf:
+            [Опр. (применяет медицинскую практику)]
+            (* <- lang_ru;; *);;
+        <- definition;;
+            <= nrel_sc_text_translation:
+                ...
+                (*
+                -> rrel_example:
+                    [«Применяет медицинскую практику» – бинарное ориентированное отношение,
+                     связывающее медицинского специалиста и медицинскую практику, которую он применяет
+                     в своей профессиональной деятельности.]
+                    (* <- lang_ru;; *);;
+                *);;
+            <= nrel_using_constants: {
+                concept_medical_specialist;
+                concept_medical_practice
+            };;
+    *);;

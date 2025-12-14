@@ -1,0 +1,47 @@
+nrel_health
+<- sc_node_norole_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+
+=> nrel_main_idtf:
+    [состояние здоровья]
+    (* <- lang_ru;; *);
+    [health state]
+    (* <- lang_en;; *);
+
+=> nrel_first_domain: concept_human;
+=> nrel_second_domain: concept_health;
+
+=> nrel_definitional_domain:
+    ...
+    (*
+        <= nrel_combination: {
+            concept_human;
+            concept_health
+        };;
+    *);
+
+<- rrel_key_sc_element:
+    ...
+    (*
+        => nrel_main_idtf:
+            [Опр. (состояние здоровья)]
+            (* <- lang_ru;; *);;
+        <- definition;;
+            <= nrel_sc_text_translation:
+                ...
+                (*
+                -> rrel_example:
+                    [«Состояние здоровья» – бинарное ориентированное отношение,
+                     связывающее человека и его состояние здоровья.]
+                    (* <- lang_ru;; *);;
+                *);;
+            <= nrel_using_constants: {
+                concept_human;
+                concept_health
+            };;
+    *);;

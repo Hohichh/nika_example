@@ -1,0 +1,37 @@
+concept_message_about_medical_study
+<- sc_node_class;
+=> nrel_main_idtf:
+	[сообщение о медицинском исследовании]
+	    (* <- lang_ru;; *);
+	[message about medical study]
+	    (* <- lang_en;; *);
+=> nrel_wit_ai_idtf:
+	[about_medical_study];
+<- concept_intent_possible_class;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+	    [Опр. (сообщение о медицинском исследовании)]
+	        (* <- lang_ru;; *);
+	    [Def. (message about medical study)]
+	        (* <- lang_en;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Сообщение о медицинском исследовании - атомарное сообщение, которое содержит медицинское исследование, информацию о котором необходимо найти.]
+			    (* <- lang_ru;; *);;
+		*);
+		...
+		(*
+		-> rrel_example: 
+			[Message about medical study is an atomic message that contains a medical study, information about which needs to be found.]
+			    (* <- lang_en;; *);;
+		*);;
+	<= nrel_using_constants:
+		{
+			concept_atomic_message
+		};;		
+	*);;

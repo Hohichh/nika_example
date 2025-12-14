@@ -1,0 +1,62 @@
+nrel_is_documented
+<- sc_node_norole_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+
+=> nrel_main_idtf:
+    [документируется в медицинской документации]
+    (* <- lang_ru;; *);
+    [is documented in medical documentation]
+    (* <- lang_en;; *);
+
+=> nrel_first_domain: 
+    concept_patient;
+    concept_medical_procedure;
+    concept_medical_condition;
+    concept_medical_organisation;
+    concept_medical_study;
+
+=> nrel_second_domain: concept_medical_documentation;
+
+=> nrel_definitional_domain:
+    ...
+    (*
+        <= nrel_combination: {
+            concept_patient;
+            concept_medical_procedure;
+            concept_medical_condition;
+            concept_medical_organisation;
+            concept_medical_study;
+            concept_medical_documentation
+        };;
+    *);
+
+<- rrel_key_sc_element:
+    ...
+    (*
+        => nrel_main_idtf:
+            [Опр. (документируется в медицинской документации)]
+            (* <- lang_ru;; *);;
+        <- definition;;
+            <= nrel_sc_text_translation:
+                ...
+                (*
+                -> rrel_example:
+                    [«Документируется в медицинской документации» – бинарное ориентированное отношение,
+                     связывающее пациентов, медицинские процедуры, состояния, организации и исследования
+                     с соответствующей медицинской документацией.]
+                    (* <- lang_ru;; *);;
+                *);;
+            <= nrel_using_constants: {
+                concept_patient;
+                concept_medical_procedure;
+                concept_medical_condition;
+                concept_medical_organisation;
+                concept_medical_study;
+                concept_medical_documentation
+            };;
+    *);;

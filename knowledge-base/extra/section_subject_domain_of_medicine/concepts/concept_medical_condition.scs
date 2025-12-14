@@ -1,0 +1,28 @@
+concept_medical_condition
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [медицинское состояние]
+    (* <- lang_ru;; *);
+    [medical condition]
+    (* <- lang_en;; *);
+
+<= nrel_inclusion:
+    concept_condition
+    (* => nrel_main_idtf:
+            [состояние]
+            (* <- lang_ru;; *);;
+       => nrel_note:
+            [Понятие, обозначающее множество устойчивых значений переменных параметров объекта.]
+            (* <- lang_ru;; *);;
+    *);
+
+=> nrel_note:
+    [Состояние организма человека или животного, 
+    которое влияет на его функции или самочувствие. и может быть изучено, 
+    наблюдаемо или измеримо. 
+    Не обязательно является патологией или болезнью.]
+    (* <- lang_ru;; *);
+
+=> nrel_is_documented_with:
+    concept_medical_documentation;;

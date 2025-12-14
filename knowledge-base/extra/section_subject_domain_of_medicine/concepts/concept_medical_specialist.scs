@@ -1,0 +1,38 @@
+concept_medical_specialist
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [медицинский специалист]
+    (* <- lang_ru;; *);
+    [medical specialist]
+    (* <- lang_en;; *);
+
+<- concept_human;
+
+<= nrel_inclusion:
+    concept_specialist
+    (* => nrel_main_idtf:
+            [специалист]
+            (* <- lang_ru;; *);;
+       => nrel_note:
+            [Лицо, обладающее профессиональными знаниями и навыками в определённой области деятельности.]
+            (* <- lang_ru;; *);;
+    *);
+
+
+=> nrel_note:
+    [Лицо, обладающее специальными знаниями, навыками и подготовкой в области медицины.
+    Медицинский специалист может работать в различных областях: клиническая медицина, профилактическая медицина,
+    фармакология, биомедицинские науки, эпидемиология и другие. Не ограничивается только врачебной деятельностью,
+    включает также исследователей, фармацевтов, лаборантов, специалистов по общественному здравоохранению.]
+    (* <- lang_ru;; *);
+
+
+=> nrel_applies_medical_practice:
+    concept_medical_practice;
+
+=> nrel_learns_medical_theory:
+    concept_medical_theory;
+
+=> nrel_uses_medical_equipment:
+    concept_medical_equipment;;

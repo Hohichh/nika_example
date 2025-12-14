@@ -1,0 +1,37 @@
+concept_message_about_medical_field
+<- sc_node_class;
+=> nrel_main_idtf:
+	[сообщение об области медицины]
+	    (* <- lang_ru;; *);
+	[message about medical field]
+	    (* <- lang_en;; *);
+=> nrel_wit_ai_idtf:
+	[about_medical_field];
+<- concept_intent_possible_class;
+<- rrel_key_sc_element:
+	...
+	(*
+	=> nrel_main_idtf:
+	    [Опр. (сообщение об области медицины)]
+	        (* <- lang_ru;; *);
+	    [Def. (message about medical field)]
+	        (* <- lang_en;; *);;
+	<- definition;;
+	<= nrel_sc_text_translation:
+		...
+		(*
+		-> rrel_example:
+			[Сообщение об области медицины - атомарное сообщение, которое содержит область медицины, информацию о которой необходимо найти.]
+			    (* <- lang_ru;; *);;
+		*);
+		...
+		(*
+		-> rrel_example: 
+			[Message about medical field is an atomic message that contains a medical field, information about which needs to be found.]
+			    (* <- lang_en;; *);;
+		*);;
+	<= nrel_using_constants:
+		{
+			concept_atomic_message
+		};;		
+	*);;

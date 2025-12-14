@@ -1,0 +1,75 @@
+patient_ivanov_petr_sergeevich
+<- concept_patient;
+
+=> nrel_main_idtf:
+    [Иванов Петр Сергеевич]
+    (* <- lang_ru;; *);
+
+=> nrel_date_of_birth:
+    [15.05.1965]
+    (* <- lang_ru;; *);
+
+=> nrel_health:
+    ivanov_petr_sergeevich_physical_health_condition
+    (*  
+        <- physical_health;;
+        
+        =>nrel_main_idtf:
+            [Состояние физического здоровья П.С.Иванова]
+            (*<-lang_ru;;*);;
+            
+        <- good(*
+                <-quality(*
+                    =>nrel_main_idtf:
+                    [качество]
+                    (*<-lang_ru;;*);;
+                *);;
+
+                =>nrel_idtf:
+                ["хорошее"]
+                (*<-lang_ru;;*);;
+            *);;
+
+        =>nrel_note:
+        [Средней степени паршивости]
+        (*<-lang_ru;;*);;
+        
+
+    *);
+    vivanov_petr_sergeevich_mental_health_condition
+    (*
+        <- mental_health;;
+        
+        =>nrel_main_idtf:
+            [Состояние психического здоровья П.С.Иванов]
+            (*<-lang_ru;;*);;
+            
+        <- good(*
+                <-quality(*
+                    =>nrel_main_idtf:
+                    [качество]
+                    (*<-lang_ru;;*);;
+                *);;
+
+                =>nrel_idtf:
+                ["хорошее"]
+                (*<-lang_ru;;*);;
+            *);;
+
+        =>nrel_note:
+            [Сохраняет позитивный настрой]
+            (*<-lang_ru;;*);;
+        
+    *);
+
+=> nrel_has_medical_condition:
+    medical_condition_arterial_hypertension;
+
+=> nrel_is_documented:
+    medical_documentation_card_112358;;
+
+nrel_date_of_birth
+<-sc_node_norole_relation;
+    => nrel_main_idtf:
+    [дата рождения]
+    (*<-lang_ru;;*);;

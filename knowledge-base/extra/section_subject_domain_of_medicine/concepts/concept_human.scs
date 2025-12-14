@@ -1,0 +1,28 @@
+concept_human
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [человек]
+    (* <- lang_ru;; *);
+    [human]
+    (* <- lang_en;; *);
+
+<= nrel_inclusion:
+    concept_organism
+    (* => nrel_main_idtf:
+            [организм]
+            (* <- lang_ru;; *);;
+       => nrel_note:
+            [Живая биологическая система, обладающая основными признаками жизни.]
+            (* <- lang_ru;; *);;
+    *);
+
+=> nrel_note:
+    [Представитель вида Homo sapiens. Включает всех людей, обладающих биологическими, физиологическими и социальными характеристиками.]
+    (* <- lang_ru;; *);
+
+=> nrel_health:
+    concept_health;
+
+=> nrel_has_medical_condition:
+    concept_medical_condition;;

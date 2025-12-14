@@ -1,0 +1,65 @@
+medical_organization_mayo_clinic
+<- concept_medical_organisation;
+
+=> nrel_main_idtf:
+    [Клиника Мэйо]
+    (* <- lang_ru;; *);
+    [Mayo Clinic]
+    (* <- lang_en;; *);
+
+=> nrel_organization_type:
+    [Частный некоммерческий академический медицинский центр.]
+    (* <- lang_ru;; *);
+
+=> nrel_foundation_year:
+    [1889 год]
+    (* <- lang_ru;; *);
+
+=> nrel_main_location:
+    [Рочестер, штат Миннесота, США (основной кампус).]
+    (* <- lang_ru;; *); 
+
+=> nrel_organizational_mission:
+    [Предоставление наилучшего ухода каждому пациенту посредством интегрированной клинической практики, образования и исследований. Основной принцип: "Нужды пациента превыше всего".]
+    (* <- lang_ru;; *);
+
+=> nrel_key_specializations:
+    [Организация является многопрофильной, но особенно известна в областях кардиологии, онкологии, неврологии, эндокринологии, гастроэнтерологии и урологии.]
+    (* <- lang_ru;; *); 
+
+=> nrel_provides_medical_service:
+    medical_service_proton_therapy;;
+
+
+/* --- Описание используемых отношений --- */
+
+nrel_organization_type
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [тип организации*]
+    (* <- lang_ru;; *);;
+
+nrel_foundation_year
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [год основания*]
+    (* <- lang_ru;; *);;
+
+nrel_main_location
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [основное местоположение*]
+    (* <- lang_ru;; *);;
+
+nrel_organizational_mission
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [миссия организации*]
+    (* <- lang_ru;; *);;
+
+nrel_key_specializations
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [ключевые специализации*]
+    (* <- lang_ru;; *);;
+

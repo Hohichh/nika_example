@@ -1,0 +1,152 @@
+concept_medicine
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [медицина]
+    (* <- lang_ru;; *);
+    [medicine]
+    (* <- lang_en;; *);
+
+<= nrel_inclusion:
+    concept_science
+    (* => nrel_main_idtf:
+            [наука]
+            (* <- lang_ru;; *);;
+       => nrel_note:
+            [деятельность, направленная на выработку и систематизацию объективных знаний о действительности.]
+            (* <- lang_ru;; *);;
+    *);
+
+=> nrel_note:
+    [Система научных знаний и практической деятельности, целями которой являются укрепление и сохранение здоровья,
+     продление жизни, предупреждение и лечение болезней человека и животных (ветеринарная медицина), 
+     а также облегчение страданий от физических и психических недугов.]
+    (* <- lang_ru;; *);
+
+=> nrel_medical_field:
+    concept_medical_field;
+
+<= nrel_subject_of_research:
+    concept_medical_study;
+
+<= nrel_subject_of_literature:
+    concept_medical_literature;
+
+=> nrel_scientific_definition:
+    [Система научных знаний и практических методов, направленных на распознавание, лечение и предупреждение болезней, сохранение и укрепление здоровья и трудоспособности людей, а также на продление их жизни.]
+    (* <- lang_ru;; *);
+
+=> nrel_etymology:
+    [Происходит от латинского выражения «ars medicina», что означает «лечебное искусство».]
+    (* <- lang_ru;; *);
+
+=> nrel_subject_of_study:
+    [Человек, его здоровье, болезни, процессы, происходящие в организме, а также влияние на него окружающей среды.]
+    (* <- lang_ru;; *);
+
+=> nrel_main_tasks:
+    [
+    - Диагностика заболеваний;
+    - Лечение и реабилитация пациентов;
+    - Профилактика (предупреждение) болезней;
+    - Сохранение и укрепление здоровья;
+    - Изучение строения и функций человеческого организма в норме и при патологии.
+    ]
+    (* <- lang_ru;; *);
+
+=> nrel_symbol:
+    [Посох Асклепия — посох, обвитый змеёй. Является одним из наиболее узнаваемых символов медицины.]
+    (* <- lang_ru;; *);
+
+=> nrel_historical_note:
+    [Основы современной научной медицины были заложены в Древней Греции. "Отцом медицины" традиционно считается Гиппократ.]
+    (* <- lang_ru;; *);
+
+=> nrel_medical_field:
+    preventive_medicine
+    (*
+        => nrel_main_idtf:
+            [профилактическая медицина]
+            (* <- lang_ru;; *);;
+    *);
+    clinical_medicine;
+    pharmacology
+    (*
+        => nrel_main_idtf:
+            [фармакология]
+            (* <- lang_ru;; *);;
+    *);
+    special_medical_fields
+    (*
+        => nrel_main_idtf:
+            [специальные области медицины]
+            (* <- lang_ru;; *);;
+    *);
+    theoretical_medicine
+    (*
+        => nrel_main_idtf:
+            [теоретическая медицина]
+            (* <- lang_ru;; *);;
+    *);
+    practical_medicine
+    (*
+        => nrel_main_idtf:
+            [практическая медицина]
+            (* <- lang_ru;; *);;
+    *);
+    evidence_based_medicine
+    (*
+        => nrel_main_idtf:
+            [доказательная медицина]
+            (* <- lang_ru;; *);;
+    *);
+    traditional_medicine
+    (*
+        => nrel_main_idtf:
+            [народная медицина]
+            (* <- lang_ru;; *);;
+    *);;
+
+/* --- Формализация отношений --- */
+
+nrel_scientific_definition
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [научное определение*]
+    (* <- lang_ru;; *);;
+
+nrel_etymology
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [этимология*]
+    (* <- lang_ru;; *);;
+
+nrel_subject_of_study
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [предмет изучения*]
+    (* <- lang_ru;; *);;
+
+nrel_main_tasks
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [основные задачи*]
+    (* <- lang_ru;; *);;
+
+nrel_symbol
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [символ*]
+    (* <- lang_ru;; *);;
+
+nrel_historical_note
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [историческая справка*]
+    (* <- lang_ru;; *);;
+
+nrel_medical_field
+<- sc_node_norole_relation;
+=> nrel_main_idtf:
+    [область медицины*]
+    (* <- lang_ru;; *);;
