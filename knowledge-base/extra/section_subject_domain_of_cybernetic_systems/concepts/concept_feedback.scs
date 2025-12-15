@@ -1,0 +1,27 @@
+concept_feedback
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Обратная связь](* <- lang_ru;; *);
+    [Feedback](* <- lang_en;; *);;
+
+concept_feedback
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Обратная связь)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Feedback)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Обратная связь — это процесс, при котором часть выходного сигнала системы возвращается на её вход для корректировки поведения. Различают положительную и отрицательную обратную связь.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [Feedback is a process where part of the output signal of a system is returned to its input to adjust behavior. There are positive and negative feedback types.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_signal;
+        concept_cybernetic_system
+    };;
+*);;

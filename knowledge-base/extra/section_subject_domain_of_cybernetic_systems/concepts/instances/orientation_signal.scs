@@ -1,0 +1,12 @@
+orientation_signal
+=> nrel_main_idtf:
+    [Сигнал ориентации](* <- lang_ru;; *);
+    [Orientation Signal](* <- lang_en;; *);
+
+=> nrel_note:
+    [Сигнал ориентации — данные от гироскопа об угловом положении и скорости вращения объекта в пространстве. Критически важен для навигационных систем.](* <- lang_ru;; *);
+
+<- concept_signal;
+
+=> nrel_information_transmission:
+    orientation_information;;

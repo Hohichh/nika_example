@@ -1,0 +1,30 @@
+concept_cybernetic_model
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Кибернетическая модель](* <- lang_ru;; *);
+    [Cybernetic model](* <- lang_en;; *);
+
+=> nrel_inclusion:
+    concept_black_box;;
+
+concept_cybernetic_model
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Кибернетическая модель)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Cybernetic model)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Кибернетическая модель — это абстрактное представление системы, описывающее её поведение с точки зрения входов, выходов и преобразований информации. Используется для анализа и проектирования систем управления.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [A cybernetic model is an abstract representation of a system that describes its behavior in terms of inputs, outputs, and information transformations. Used for analysis and design of control systems.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_cybernetic_system;
+        concept_black_box
+    };;
+*);;

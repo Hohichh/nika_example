@@ -1,0 +1,34 @@
+concept_cybernetic_system
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Кибернетическая система](* <- lang_ru;; *);
+    [Cybernetic system](* <- lang_en;; *);
+
+=> nrel_inclusion:
+    concept_control_system;
+    concept_automatic_control_system;
+    concept_adaptive_system;
+    concept_intelligent_control_system;;
+
+concept_cybernetic_system
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Кибернетическая система)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Cybernetic system)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Кибернетическая система — это система, способная воспринимать, хранить и перерабатывать информацию и использовать её для управления и регулирования. Основными особенностями являются наличие обратной связи, способность к самоорганизации и целенаправленное поведение.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [A cybernetic system is a system capable of receiving, storing, and processing information and using it for control and regulation. Key features include feedback, self-organization capability, and goal-directed behavior.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_feedback;
+        concept_control_system;
+        concept_information
+    };;
+*);;

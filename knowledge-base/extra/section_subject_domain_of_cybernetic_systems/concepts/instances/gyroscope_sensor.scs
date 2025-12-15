@@ -1,0 +1,12 @@
+gyroscope_sensor
+=> nrel_main_idtf:
+    [Гироскоп](* <- lang_ru;; *);
+    [Gyroscope Sensor](* <- lang_en;; *);
+
+=> nrel_note:
+    [Гироскоп — датчик угловой скорости и ориентации в пространстве. Используется в системах навигации, автопилотах, стабилизаторах камер и смартфонах.](* <- lang_ru;; *);
+
+<- concept_sensor;
+
+=> nrel_perception:
+    orientation_signal;;

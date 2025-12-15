@@ -1,0 +1,17 @@
+industrial_robot_kuka
+=> nrel_main_idtf:
+    [Промышленный робот KUKA](* <- lang_ru;; *);
+    [KUKA Industrial Robot](* <- lang_en;; *);
+
+=> nrel_note:
+    [Промышленный робот KUKA — это программируемый манипулятор, широко используемый в автомобильной промышленности для сварки, сборки и обработки материалов. Является примером кибернетической системы с высокой точностью позиционирования.](* <- lang_ru;; *);
+
+<- concept_robot;
+<- concept_cybernetic_system;
+<- concept_automatic_control_system;
+
+=> nrel_cybernetic_component:
+    position_sensor;
+    force_sensor;
+    robot_controller;
+    servo_actuator;;

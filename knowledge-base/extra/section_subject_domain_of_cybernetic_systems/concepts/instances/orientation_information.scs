@@ -1,0 +1,9 @@
+orientation_information
+=> nrel_main_idtf:
+    [Информация об ориентации](* <- lang_ru;; *);
+    [Orientation Information](* <- lang_en;; *);
+
+=> nrel_note:
+    [Информация об ориентации — данные о пространственном положении объекта (углы крена, тангажа, рыскания), необходимые для навигации и стабилизации.](* <- lang_ru;; *);
+
+<- concept_information;;

@@ -1,0 +1,27 @@
+concept_regulator
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Регулятор](* <- lang_ru;; *);
+    [Regulator](* <- lang_en;; *);;
+
+concept_regulator
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Регулятор)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Regulator)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Регулятор — это устройство или алгоритм, обеспечивающий поддержание заданного значения выходной величины системы путём автоматической корректировки управляющего воздействия. Примеры: ПИД-регулятор, П-регулятор.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [A regulator is a device or algorithm that maintains a set output value of a system by automatically adjusting the control action. Examples: PID controller, P-controller.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_controller;
+        concept_control_algorithm
+    };;
+*);;

@@ -1,0 +1,12 @@
+distance_signal
+=> nrel_main_idtf:
+    [Сигнал дистанции](* <- lang_ru;; *);
+    [Distance Signal](* <- lang_en;; *);
+
+=> nrel_note:
+    [Сигнал дистанции — электрический сигнал, содержащий информацию о расстоянии до объекта, измеренном радаром или лидаром.](* <- lang_ru;; *);
+
+<- concept_signal;
+
+=> nrel_information_transmission:
+    distance_information;;

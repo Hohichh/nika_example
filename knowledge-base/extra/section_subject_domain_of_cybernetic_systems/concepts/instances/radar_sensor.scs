@@ -1,0 +1,12 @@
+radar_sensor
+=> nrel_main_idtf:
+    [Радар](* <- lang_ru;; *);
+    [Radar Sensor](* <- lang_en;; *);
+
+=> nrel_note:
+    [Радар — датчик, использующий радиоволны для определения расстояния, скорости и направления движения объектов. Применяется в автопилотах, адаптивном круиз-контроле.](* <- lang_ru;; *);
+
+<- concept_sensor;
+
+=> nrel_perception:
+    distance_signal;;

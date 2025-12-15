@@ -1,0 +1,27 @@
+concept_black_box
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Чёрный ящик](* <- lang_ru;; *);
+    [Black box](* <- lang_en;; *);;
+
+concept_black_box
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Чёрный ящик)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Black box)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Чёрный ящик — это модель системы, в которой известны только входные и выходные данные, а внутреннее устройство системы неизвестно или не рассматривается. Широко используется в кибернетике для анализа сложных систем.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [A black box is a system model where only input and output data are known, while the internal structure is unknown or not considered. Widely used in cybernetics for analyzing complex systems.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_cybernetic_model;
+        concept_signal
+    };;
+*);;

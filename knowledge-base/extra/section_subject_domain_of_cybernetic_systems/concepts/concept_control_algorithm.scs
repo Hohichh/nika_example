@@ -1,0 +1,27 @@
+concept_control_algorithm
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Алгоритм управления](* <- lang_ru;; *);
+    [Control algorithm](* <- lang_en;; *);;
+
+concept_control_algorithm
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Алгоритм управления)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Control algorithm)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Алгоритм управления — это последовательность операций, выполняемых контроллером для вычисления управляющего воздействия на основе входных данных от датчиков и заданных параметров.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [A control algorithm is a sequence of operations performed by a controller to calculate control action based on input data from sensors and specified parameters.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_controller;
+        concept_sensor
+    };;
+*);;

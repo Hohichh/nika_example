@@ -1,0 +1,52 @@
+nrel_cybernetic_component
+<- sc_node_norole_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+    [компонент кибернетической системы*]
+    (* <- lang_ru;; *);
+    [cybernetic component*]
+    (* <- lang_en;; *);
+
+=> nrel_first_domain:
+    concept_cybernetic_system;
+
+=> nrel_second_domain:
+    concept_controller;
+
+=> nrel_definitional_domain:
+    ...
+    (*
+        <= nrel_combination: {
+            concept_cybernetic_system;
+            concept_controller;
+            concept_sensor;
+            concept_actuator
+        };;
+    *);
+
+<- rrel_key_sc_element:
+    ...
+    (*
+        => nrel_main_idtf:
+            [Опр. (компонент кибернетической системы*)]
+            (* <- lang_ru;; *);;
+        <- definition;;
+        <= nrel_sc_text_translation:
+            ...
+            (*
+                -> rrel_example:
+                    [Компонент кибернетической системы* — бинарное ориентированное отношение, связывающее кибернетическую систему с её составными частями (контроллерами, датчиками, исполнительными устройствами).]
+                    (* <- lang_ru;; *);;
+            *);;
+        <= nrel_using_constants: {
+            concept_cybernetic_system;
+            concept_controller;
+            concept_sensor;
+            concept_actuator
+        };;
+    *);;

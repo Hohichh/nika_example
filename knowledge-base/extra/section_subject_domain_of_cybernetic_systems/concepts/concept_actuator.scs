@@ -1,0 +1,27 @@
+concept_actuator
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Исполнительное устройство](* <- lang_ru;; *);
+    [Actuator](* <- lang_en;; *);;
+
+concept_actuator
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Исполнительное устройство)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Actuator)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Исполнительное устройство (актуатор) — это устройство, преобразующее управляющий сигнал в физическое воздействие на объект управления (движение, нагрев, изменение состояния).](* <- lang_ru;; *);;
+        -> rrel_example:
+            [An actuator is a device that converts a control signal into a physical action on a controlled object (movement, heating, state change).](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_signal;
+        concept_controller
+    };;
+*);;

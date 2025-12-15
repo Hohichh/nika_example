@@ -1,0 +1,9 @@
+temperature_information
+=> nrel_main_idtf:
+    [Информация о температуре](* <- lang_ru;; *);
+    [Temperature Information](* <- lang_en;; *);
+
+=> nrel_note:
+    [Информация о температуре — данные о текущем тепловом состоянии объекта или среды, используемые для принятия решений в системе терморегулирования.](* <- lang_ru;; *);
+
+<- concept_information;;

@@ -1,0 +1,27 @@
+concept_homeostasis
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Гомеостаз](* <- lang_ru;; *);
+    [Homeostasis](* <- lang_en;; *);;
+
+concept_homeostasis
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Гомеостаз)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Homeostasis)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Гомеостаз — это способность системы поддерживать внутреннее равновесие путём регулирования своих параметров при изменении внешних условий. Является ключевым свойством кибернетических систем.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [Homeostasis is the ability of a system to maintain internal equilibrium by regulating its parameters in response to changing external conditions. It is a key property of cybernetic systems.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_feedback;
+        concept_cybernetic_system
+    };;
+*);;

@@ -1,0 +1,14 @@
+autopilot_controller
+=> nrel_main_idtf:
+    [Контроллер автопилота](* <- lang_ru;; *);
+    [Autopilot Controller](* <- lang_en;; *);
+
+=> nrel_note:
+    [Контроллер автопилота — интеллектуальная система управления, обрабатывающая данные от множества датчиков (GPS, гироскоп, акселерометр) и принимающая решения о траектории и скорости движения.](* <- lang_ru;; *);
+
+<- concept_controller;
+<- concept_intelligent_control_system;
+
+=> nrel_signal_processing:
+    orientation_signal;
+    position_signal;;

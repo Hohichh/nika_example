@@ -1,0 +1,16 @@
+adaptive_cruise_control
+=> nrel_main_idtf:
+    [Адаптивный круиз-контроль](* <- lang_ru;; *);
+    [Adaptive Cruise Control](* <- lang_en;; *);
+
+=> nrel_note:
+    [Адаптивный круиз-контроль — система адаптивного управления скоростью автомобиля, которая автоматически регулирует скорость для поддержания безопасной дистанции до впереди идущего транспорта.](* <- lang_ru;; *);
+
+<- concept_adaptive_system;
+<- concept_automatic_control_system;
+
+=> nrel_adaptation:
+    distance_information;
+
+=> nrel_cybernetic_component:
+    radar_sensor;;

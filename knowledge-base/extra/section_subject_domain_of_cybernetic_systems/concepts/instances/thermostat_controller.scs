@@ -1,0 +1,15 @@
+thermostat_controller
+=> nrel_main_idtf:
+    [Контроллер термостата](* <- lang_ru;; *);
+    [Thermostat Controller](* <- lang_en;; *);
+
+=> nrel_note:
+    [Контроллер термостата — устройство, сравнивающее текущую температуру с заданной и управляющее нагревателем или охладителем для поддержания комфортных условий.](* <- lang_ru;; *);
+
+<- concept_controller;
+
+=> nrel_control:
+    heating_actuator;
+
+=> nrel_signal_processing:
+    temperature_signal;;

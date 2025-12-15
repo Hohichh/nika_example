@@ -1,0 +1,12 @@
+temperature_signal
+=> nrel_main_idtf:
+    [Температурный сигнал](* <- lang_ru;; *);
+    [Temperature Signal](* <- lang_en;; *);
+
+=> nrel_note:
+    [Температурный сигнал — электрический сигнал, пропорциональный измеряемой температуре. Формируется датчиком температуры и поступает на вход контроллера.](* <- lang_ru;; *);
+
+<- concept_signal;
+
+=> nrel_information_transmission:
+    temperature_information;;

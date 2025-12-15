@@ -1,0 +1,27 @@
+concept_signal
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Сигнал](* <- lang_ru;; *);
+    [Signal](* <- lang_en;; *);;
+
+
+concept_signal
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Сигнал)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Signal)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Сигнал — это физический процесс, несущий информацию. В кибернетических системах сигналы используются для передачи данных между элементами системы (датчиками, контроллерами, исполнительными устройствами).](* <- lang_ru;; *);;
+        -> rrel_example:
+            [A signal is a physical process carrying information. In cybernetic systems, signals are used to transfer data between system elements (sensors, controllers, actuators).](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_information
+    };;
+*);;

@@ -1,0 +1,16 @@
+robot_controller
+=> nrel_main_idtf:
+    [Контроллер робота](* <- lang_ru;; *);
+    [Robot Controller](* <- lang_en;; *);
+
+=> nrel_note:
+    [Контроллер робота — вычислительное устройство, управляющее движениями промышленного робота на основе данных от датчиков положения и силы. Реализует траекторное управление и алгоритмы безопасности.](* <- lang_ru;; *);
+
+<- concept_controller;
+
+=> nrel_control:
+    servo_actuator;
+
+=> nrel_signal_processing:
+    position_signal;
+    force_signal;;

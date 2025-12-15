@@ -1,0 +1,12 @@
+force_signal
+=> nrel_main_idtf:
+    [Сигнал силы](* <- lang_ru;; *);
+    [Force Signal](* <- lang_en;; *);
+
+=> nrel_note:
+    [Сигнал силы — электрический сигнал от датчика силы, пропорциональный механическому воздействию. Используется в робототехнике для контроля усилия.](* <- lang_ru;; *);
+
+<- concept_signal;
+
+=> nrel_information_transmission:
+    force_information;;

@@ -1,0 +1,14 @@
+black_box_model
+=> nrel_main_idtf:
+    [Модель чёрного ящика](* <- lang_ru;; *);
+    [Black Box Model](* <- lang_en;; *);
+
+=> nrel_note:
+    [Модель чёрного ящика — кибернетическая модель, в которой система рассматривается только с точки зрения её входов и выходов, без учёта внутренней структуры. Применяется для анализа сложных систем с неизвестным устройством.](* <- lang_ru;; *);
+
+<- concept_black_box;
+<- concept_cybernetic_model;
+
+=> nrel_modeling:
+    thermostat;
+    autopilot;;

@@ -1,0 +1,90 @@
+section_subject_domain_of_cybernetic_systems
+=> nrel_main_idtf:
+    [Раздел. Предметная область кибернетических систем]
+    (* <- lang_ru;; *);
+    [Section. Subject domain of cybernetic systems]
+    (* <- lang_en;; *);
+<- atomic_section;;
+
+section_subject_domain_of_cybernetic_systems =
+[*
+    subject_domain_of_cybernetic_systems
+    <- sc_node_struct;
+    => nrel_main_idtf:
+        [Предметная область кибернетических систем](* <- lang_ru;; *);
+        [Subject domain of cybernetic systems](* <- lang_en;; *);
+    <- subject_domain;
+
+    -> rrel_maximum_studied_object_class:
+        concept_cybernetic_system;
+
+    -> rrel_not_maximum_studied_object_class:
+        concept_feedback;
+        concept_control_system;
+        concept_automatic_control_system;
+        concept_adaptive_system;
+        concept_intelligent_control_system;
+        concept_robot;
+        concept_controller;
+        concept_sensor;
+        concept_actuator;
+        concept_signal;
+        concept_information;
+        concept_control_algorithm;
+        concept_cybernetic_model;
+        concept_homeostasis;
+        concept_black_box;
+        concept_regulator;
+
+    -> rrel_explored_relation:
+        nrel_main_idtf;
+        nrel_feedback_loop;
+        nrel_control;
+        nrel_input_signal;
+        nrel_output_signal;
+        nrel_regulation;
+        nrel_adaptation;
+        nrel_modeling;
+        nrel_signal_processing;
+        nrel_information_transmission;
+        nrel_perception;
+        nrel_cybernetic_component;
+        nrel_type_of_cybernetic_system;
+        nrel_system_state;
+        nrel_system_goal;;
+*];;
+
+section_subject_domain_of_cybernetic_systems
+-> rrel_key_sc_element:
+    subject_domain_of_cybernetic_systems;
+    concept_cybernetic_system;
+    concept_feedback;
+    concept_control_system;
+    concept_automatic_control_system;
+    concept_adaptive_system;
+    concept_intelligent_control_system;
+    concept_robot;
+    concept_controller;
+    concept_sensor;
+    concept_actuator;
+    concept_signal;
+    concept_information;
+    concept_control_algorithm;
+    concept_cybernetic_model;
+    concept_homeostasis;
+    concept_black_box;
+    concept_regulator;
+    nrel_feedback_loop;
+    nrel_control;
+    nrel_input_signal;
+    nrel_output_signal;
+    nrel_regulation;
+    nrel_adaptation;
+    nrel_modeling;
+    nrel_signal_processing;
+    nrel_information_transmission;
+    nrel_perception;
+    nrel_cybernetic_component;
+    nrel_type_of_cybernetic_system;
+    nrel_system_state;
+    nrel_system_goal;;

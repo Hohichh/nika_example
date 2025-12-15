@@ -1,0 +1,28 @@
+concept_robot
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Робот](* <- lang_ru;; *);
+    [Robot](* <- lang_en;; *);;
+
+concept_robot
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Робот)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Robot)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Робот — это автоматическое устройство, предназначенное для выполнения производственных или иных операций, обычно выполняемых человеком. Робот содержит датчики, контроллер и исполнительные механизмы.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [A robot is an automatic device designed to perform production or other operations usually done by humans. A robot contains sensors, a controller, and actuators.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_sensor;
+        concept_controller;
+        concept_actuator
+    };;
+*);;

@@ -1,0 +1,13 @@
+servo_actuator
+=> nrel_main_idtf:
+    [Сервопривод](* <- lang_ru;; *);
+    [Servo Actuator](* <- lang_en;; *);
+
+=> nrel_note:
+    [Сервопривод — исполнительное устройство с обратной связью, обеспечивающее точное позиционирование. Используется в робототехнике, станках с ЧПУ, автопилотах.](* <- lang_ru;; *);
+
+<- concept_actuator;
+
+<= nrel_control:
+    pid_controller;
+    robot_controller;;

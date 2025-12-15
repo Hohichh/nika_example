@@ -1,0 +1,48 @@
+nrel_feedback_loop
+<- sc_node_norole_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+    [цикл обратной связи*]
+    (* <- lang_ru;; *);
+    [feedback loop*]
+    (* <- lang_en;; *);
+
+=> nrel_first_domain:
+    concept_cybernetic_system;
+
+=> nrel_second_domain:
+    concept_feedback;
+
+=> nrel_definitional_domain:
+    ...
+    (*
+        <= nrel_combination: {
+            concept_cybernetic_system;
+            concept_feedback
+        };;
+    *);
+
+<- rrel_key_sc_element:
+    ...
+    (*
+        => nrel_main_idtf:
+            [Опр. (цикл обратной связи*)]
+            (* <- lang_ru;; *);;
+        <- definition;;
+        <= nrel_sc_text_translation:
+            ...
+            (*
+                -> rrel_example:
+                    [Цикл обратной связи* — бинарное ориентированное отношение, связывающее кибернетическую систему с механизмом обратной связи, который обеспечивает регулирование поведения системы.]
+                    (* <- lang_ru;; *);;
+            *);;
+        <= nrel_using_constants: {
+            concept_cybernetic_system;
+            concept_feedback
+        };;
+    *);;

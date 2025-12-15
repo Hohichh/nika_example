@@ -1,0 +1,26 @@
+concept_information
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Информация](* <- lang_ru;; *);
+    [Information](* <- lang_en;; *);;
+
+concept_information
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Информация)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Information)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Информация — это сведения о состоянии системы и окружающей среды, которые уменьшают неопределённость. В кибернетике информация является основой для принятия решений и управления.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [Information is data about the state of a system and its environment that reduces uncertainty. In cybernetics, information is the basis for decision-making and control.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_cybernetic_system
+    };;
+*);;

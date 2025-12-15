@@ -1,0 +1,12 @@
+temperature_sensor
+=> nrel_main_idtf:
+    [Датчик температуры](* <- lang_ru;; *);
+    [Temperature Sensor](* <- lang_en;; *);
+
+=> nrel_note:
+    [Датчик температуры — устройство, преобразующее температуру окружающей среды в электрический сигнал. Используется в термостатах, системах климат-контроля, промышленных процессах.](* <- lang_ru;; *);
+
+<- concept_sensor;
+
+=> nrel_perception:
+    temperature_signal;;

@@ -1,0 +1,12 @@
+position_sensor
+=> nrel_main_idtf:
+    [Датчик положения](* <- lang_ru;; *);
+    [Position Sensor](* <- lang_en;; *);
+
+=> nrel_note:
+    [Датчик положения (энкодер) — устройство, измеряющее угловое или линейное положение механизма. Широко используется в промышленных роботах и станках с ЧПУ.](* <- lang_ru;; *);
+
+<- concept_sensor;
+
+=> nrel_perception:
+    position_signal;;

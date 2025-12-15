@@ -1,0 +1,27 @@
+concept_intelligent_control_system
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Интеллектуальная система управления](* <- lang_ru;; *);
+    [Intelligent control system](* <- lang_en;; *);;
+
+concept_intelligent_control_system
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Интеллектуальная система управления)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Intelligent control system)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Интеллектуальная система управления — это система управления, использующая методы искусственного интеллекта (нейронные сети, нечёткую логику, экспертные системы) для принятия решений в условиях неопределённости.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [An intelligent control system is a control system that uses artificial intelligence methods (neural networks, fuzzy logic, expert systems) for decision-making under uncertainty.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_adaptive_system;
+        concept_control_algorithm
+    };;
+*);;

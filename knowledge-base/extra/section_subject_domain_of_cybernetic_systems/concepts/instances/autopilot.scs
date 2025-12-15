@@ -1,0 +1,19 @@
+autopilot
+=> nrel_main_idtf:
+    [Автопилот](* <- lang_ru;; *);
+    [Autopilot](* <- lang_en;; *);
+
+=> nrel_note:
+    [Автопилот — это интеллектуальная кибернетическая система, обеспечивающая автоматическое управление транспортным средством (самолётом, автомобилем, кораблём) без участия человека. Использует множество датчиков и сложные алгоритмы управления.](* <- lang_ru;; *);
+
+<- concept_cybernetic_system;
+<- concept_intelligent_control_system;
+<- concept_adaptive_system;
+
+=> nrel_feedback_loop:
+    negative_feedback;
+
+=> nrel_cybernetic_component:
+    gyroscope_sensor;
+    gps_sensor;
+    autopilot_controller;;

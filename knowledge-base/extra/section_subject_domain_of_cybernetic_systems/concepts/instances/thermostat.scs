@@ -1,0 +1,18 @@
+thermostat
+=> nrel_main_idtf:
+    [Термостат](* <- lang_ru;; *);
+    [Thermostat](* <- lang_en;; *);
+
+=> nrel_note:
+    [Термостат — это простейшая кибернетическая система с отрицательной обратной связью, которая поддерживает заданную температуру в помещении. Использует датчик температуры и нагреватель/охладитель.](* <- lang_ru;; *);
+
+<- concept_cybernetic_system;
+<- concept_automatic_control_system;
+
+=> nrel_feedback_loop:
+    negative_feedback;
+
+=> nrel_cybernetic_component:
+    temperature_sensor;
+    heating_actuator;
+    thermostat_controller;;

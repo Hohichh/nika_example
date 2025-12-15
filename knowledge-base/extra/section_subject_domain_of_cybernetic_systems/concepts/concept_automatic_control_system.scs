@@ -1,0 +1,28 @@
+concept_automatic_control_system
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Автоматическая система управления](* <- lang_ru;; *);
+    [Automatic control system](* <- lang_en;; *);;
+
+concept_automatic_control_system
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Автоматическая система управления)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Automatic control system)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Автоматическая система управления (АСУ) — это система управления, осуществляющая управление объектом без непосредственного участия человека. Использует контроллеры, датчики и исполнительные устройства для автоматического регулирования.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [An automatic control system (ACS) is a control system that manages an object without direct human participation. It uses controllers, sensors, and actuators for automatic regulation.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_controller;
+        concept_sensor;
+        concept_actuator
+    };;
+*);;

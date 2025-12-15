@@ -1,0 +1,48 @@
+nrel_system_goal
+<- sc_node_norole_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+    [цель системы*]
+    (* <- lang_ru;; *);
+    [system goal*]
+    (* <- lang_en;; *);
+
+=> nrel_first_domain:
+    concept_cybernetic_system;
+
+=> nrel_second_domain:
+    concept_information;
+
+=> nrel_definitional_domain:
+    ...
+    (*
+        <= nrel_combination: {
+            concept_cybernetic_system;
+            concept_information
+        };;
+    *);
+
+<- rrel_key_sc_element:
+    ...
+    (*
+        => nrel_main_idtf:
+            [Опр. (цель системы*)]
+            (* <- lang_ru;; *);;
+        <- definition;;
+        <= nrel_sc_text_translation:
+            ...
+            (*
+                -> rrel_example:
+                    [Цель системы* — бинарное ориентированное отношение, связывающее кибернетическую систему с описанием желаемого состояния или результата, к которому стремится система.]
+                    (* <- lang_ru;; *);;
+            *);;
+        <= nrel_using_constants: {
+            concept_cybernetic_system;
+            concept_information
+        };;
+    *);;

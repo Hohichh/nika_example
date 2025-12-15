@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GWF version="2.0">
+    <staticSector>
+        <node type="node/const/perm/group" idtf="concept_message_about_signal" shapeColor="193" id="347648272" parent="346698240" left="0" top="0" right="176.172" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="242.606" y="-41.6749" haveBus="false" idtf_pos="2">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/var/perm/general" idtf="_message" shapeColor="193" id="347487648" parent="346698240" left="0" top="0" right="59.2344" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="182.298" y="40.284" haveBus="false" idtf_pos="0">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/var/perm/general" idtf="_entity" shapeColor="193" id="347437440" parent="346698240" left="0" top="0" right="44.0781" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="367.584" y="39.315" haveBus="false" idtf_pos="0">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/group" idtf="concept_message" shapeColor="193" id="347559760" parent="346698240" left="0" top="0" right="100.359" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="179.81" y="-17.442" haveBus="false" idtf_pos="2">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/role" idtf="rrel_entity" shapeColor="193" id="347455312" parent="346698240" left="0" top="0" right="63.5469" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="290.184" y="-21.885" haveBus="false" idtf_pos="0">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <pair type="pair/var/pos/perm/orient/membership" idtf="" shapeColor="193" id="347691360" parent="346698240" id_b="347559760" id_e="347487648" b_x="179.81" b_y="-17.442" e_x="182.298" e_y="40.284" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/var/pos/perm/orient/membership" idtf="" shapeColor="193" id="347700672" parent="346698240" id_b="347648272" id_e="347487648" b_x="242.606" b_y="-41.6749" e_x="182.298" e_y="40.284" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/var/pos/perm/orient/membership" idtf="" shapeColor="193" id="347694816" parent="346698240" id_b="347455312" id_e="346645808" b_x="290.184" b_y="-21.885" e_x="-158" e_y="-139" dotBBalance="0" dotEBalance="0.59143">
+            <points/>
+        </pair>
+        <pair type="pair/var/pos/perm/orient/membership" idtf="" shapeColor="193" id="346645808" parent="346698240" id_b="347487648" id_e="347437440" b_x="182.298" b_y="40.284" e_x="367.584" e_y="39.315" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <contour type="contour/const/perm" idtf="" shapeColor="193" id="346698240" parent="0">
+            <points>
+                <point x="3.693" y="-92.5139"/>
+                <point x="1.235" y="78.897"/>
+                <point x="447.877" y="78.921"/>
+                <point x="450.341" y="-92.2039"/>
+            </points>
+        </contour>
+        <node type="node/const/perm/group" idtf="concept_message_about_signal" shapeColor="193" id="347541728" parent="346211232" left="0" top="0" right="176.172" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="276.446" y="298.097" haveBus="false" idtf_pos="4">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/var/perm/general" idtf="_reply_message" shapeColor="193" id="347615376" parent="346211232" left="0" top="0" right="92.4219" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="275.004" y="387.295" haveBus="false" idtf_pos="5">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/var/perm/general" idtf="_message" shapeColor="193" id="347631600" parent="346211232" left="0" top="0" right="59.2344" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="104.171" y="387.236" haveBus="false" idtf_pos="0">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/relation" idtf="nrel_reply" shapeColor="193" id="347375760" parent="346211232" left="0" top="0" right="62.8281" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="176.738" y="338.449" haveBus="false" idtf_pos="3">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/group" idtf="concept_atomic_message" shapeColor="193" id="347405568" parent="346211232" left="0" top="0" right="142.953" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="275.411" y="444.731" haveBus="false" idtf_pos="1">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <pair type="pair/var/-/perm/orient" idtf="" shapeColor="193" id="346645568" parent="346211232" id_b="347631600" id_e="347615376" b_x="104.171" b_y="387.236" e_x="275.004" e_y="387.295" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/var/pos/perm/orient/membership" idtf="" shapeColor="193" id="346646288" parent="346211232" id_b="347405568" id_e="347615376" b_x="275.411" b_y="444.731" e_x="275.004" e_y="387.295" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/var/pos/perm/orient/membership" idtf="" shapeColor="193" id="347702624" parent="346211232" id_b="347375760" id_e="346645568" b_x="176.738" b_y="338.449" e_x="-158" e_y="-139" dotBBalance="0" dotEBalance="0.427775">
+            <points/>
+        </pair>
+        <pair type="pair/var/pos/perm/orient/membership" idtf="" shapeColor="193" id="347690384" parent="346211232" id_b="347541728" id_e="347615376" b_x="276.446" b_y="298.097" e_x="275.004" e_y="387.295" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <contour type="contour/const/perm" idtf="" shapeColor="193" id="346211232" parent="0">
+            <points>
+                <point x="40.328" y="278.321"/>
+                <point x="39.672" y="482.373"/>
+                <point x="412.905" y="486.547"/>
+                <point x="412.65" y="280.505"/>
+            </points>
+        </contour>
+        <node type="node/const/perm/group" idtf="concept_phrase_about_signal" shapeColor="193" id="347576688" parent="0" left="0" top="0" right="167.516" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="736.284" y="137.638" haveBus="false" idtf_pos="3">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/general" idtf="lr_message_about_signal" shapeColor="193" id="347504112" parent="0" left="0" top="0" right="143.703" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="494.102" y="137.638" haveBus="false" idtf_pos="2">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/relation" idtf="nrel_answer_pattern" shapeColor="193" id="345501488" parent="0" left="0" top="0" right="119.125" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="531.264" y="210.07" haveBus="false" idtf_pos="0">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/group" idtf="concept_answer_on_standard_message_rule_priority_1" shapeColor="193" id="347522208" parent="0" left="0" top="0" right="306.063" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="537.569" y="60.494" haveBus="false" idtf_pos="3">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/group" idtf="concept_answer_on_standard_message_rule" shapeColor="193" id="347595664" parent="0" left="0" top="0" right="246.875" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="494.102" y="33.81" haveBus="false" idtf_pos="3">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/role" idtf="rrel_main_key_sc_element" shapeColor="193" id="347667248" parent="0" left="0" top="0" right="151.594" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="291.575" y="209.47" haveBus="false" idtf_pos="0">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/group" idtf="atomic_logical_formula" shapeColor="193" id="347422560" parent="0" left="0" top="0" right="136.5" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="-69.5" y="187.669" haveBus="false" idtf_pos="4">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/relation" idtf="nrel_implication" shapeColor="193" id="347390400" parent="0" left="0" top="0" right="96.7813" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="132.9" y="194.869" haveBus="false" idtf_pos="4">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/role" idtf="rrel_1" shapeColor="193" id="347471152" parent="0" left="0" top="0" right="40.4688" bottom="23" textColor="244" text_angle="0" text_font="Times New Roman" font_size="10" x="681.436" y="191.07" haveBus="false" idtf_pos="0">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/tuple" idtf="" shapeColor="193" id="347454400" parent="0" x="649.733" y="137.638" haveBus="false" idtf_pos="0">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="193" id="347701648" parent="0" id_b="347471152" id_e="347699696" b_x="681.436" b_y="191.07" e_x="-158" e_y="-139" dotBBalance="0" dotEBalance="0.329963">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="193" id="347250480" parent="0" id_b="347422560" id_e="346698240" b_x="-69.5" b_y="187.669" e_x="225.788" e_y="-6.79643" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="193" id="347698720" parent="0" id_b="347390400" id_e="339779760" b_x="132.9" b_y="194.869" e_x="-158" e_y="-139" dotBBalance="0" dotEBalance="0.58238">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="193" id="347699696" parent="0" id_b="347454400" id_e="347576688" b_x="649.733" b_y="137.638" e_x="736.284" e_y="137.638" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="193" id="347697744" parent="0" id_b="347422560" id_e="346211232" b_x="-69.5" b_y="187.669" e_x="226.288" e_y="382.434" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="193" id="347696768" parent="0" id_b="347595664" id_e="347504112" b_x="494.102" b_y="33.81" e_x="494.102" e_y="137.638" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="193" id="347695792" parent="0" id_b="347522208" id_e="347504112" b_x="537.569" b_y="60.494" e_x="494.102" e_y="137.638" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/-/perm/orient" idtf="" shapeColor="193" id="347692336" parent="0" id_b="347504112" id_e="347454400" b_x="494.102" b_y="137.638" e_x="649.733" e_y="137.638" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="193" id="347693248" parent="0" id_b="345501488" id_e="347692336" b_x="531.264" b_y="210.07" e_x="-158" e_y="-139" dotBBalance="0" dotEBalance="0.198387">
+            <points/>
+        </pair>
+        <pair type="pair/const/-/perm/orient" idtf="" shapeColor="193" id="339779760" parent="0" id_b="346698240" id_e="346211232" b_x="225.788" b_y="-6.79643" e_x="226.288" e_y="382.434" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="193" id="346646048" parent="0" id_b="347504112" id_e="339779760" b_x="494.102" b_y="137.638" e_x="-158" e_y="-139" dotBBalance="0" dotEBalance="0.310877">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="193" id="346074192" parent="0" id_b="347667248" id_e="346646048" b_x="291.575" b_y="209.47" e_x="-158" e_y="-139" dotBBalance="0" dotEBalance="0.746152">
+            <points/>
+        </pair>
+    </staticSector>
+</GWF>

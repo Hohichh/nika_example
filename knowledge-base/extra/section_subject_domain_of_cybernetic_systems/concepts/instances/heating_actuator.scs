@@ -1,0 +1,13 @@
+heating_actuator
+=> nrel_main_idtf:
+    [Нагревательный элемент](* <- lang_ru;; *);
+    [Heating Element](* <- lang_en;; *);
+
+=> nrel_note:
+    [Нагревательный элемент — исполнительное устройство, преобразующее электрическую энергию в тепло. Управляется термостатом для поддержания заданной температуры.](* <- lang_ru;; *);
+
+<- concept_actuator;
+
+<= nrel_control:
+    thermostat_controller;
+    pid_controller;;

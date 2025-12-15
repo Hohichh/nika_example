@@ -1,0 +1,9 @@
+position_information
+=> nrel_main_idtf:
+    [Информация о положении](* <- lang_ru;; *);
+    [Position Information](* <- lang_en;; *);
+
+=> nrel_note:
+    [Информация о положении — данные о координатах или угловом положении объекта в пространстве, необходимые для управления движением.](* <- lang_ru;; *);
+
+<- concept_information;;

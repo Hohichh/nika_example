@@ -1,0 +1,27 @@
+concept_sensor
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Датчик](* <- lang_ru;; *);
+    [Sensor](* <- lang_en;; *);;
+
+concept_sensor
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Датчик)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Sensor)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Датчик — это устройство, преобразующее физическую величину (температуру, давление, скорость и др.) в электрический сигнал, пригодный для обработки контроллером.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [A sensor is a device that converts a physical quantity (temperature, pressure, speed, etc.) into an electrical signal suitable for processing by a controller.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_signal;
+        concept_controller
+    };;
+*);;

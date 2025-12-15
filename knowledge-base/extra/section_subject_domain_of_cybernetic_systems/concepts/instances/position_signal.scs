@@ -1,0 +1,12 @@
+position_signal
+=> nrel_main_idtf:
+    [Сигнал положения](* <- lang_ru;; *);
+    [Position Signal](* <- lang_en;; *);
+
+=> nrel_note:
+    [Сигнал положения — электрический сигнал, содержащий информацию о текущих координатах или угловом положении механизма. Используется в системах позиционирования.](* <- lang_ru;; *);
+
+<- concept_signal;
+
+=> nrel_information_transmission:
+    position_information;;

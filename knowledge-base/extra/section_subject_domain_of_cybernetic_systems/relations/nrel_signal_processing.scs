@@ -1,0 +1,48 @@
+nrel_signal_processing
+<- sc_node_norole_relation;
+<- relation;
+<- binary_relation;
+<- oriented_relation;
+<- antireflexive_relation;
+<- asymmetric_relation;
+<- antitransitive_relation;
+=> nrel_main_idtf:
+    [обработка сигнала*]
+    (* <- lang_ru;; *);
+    [signal processing*]
+    (* <- lang_en;; *);
+
+=> nrel_first_domain:
+    concept_controller;
+
+=> nrel_second_domain:
+    concept_signal;
+
+=> nrel_definitional_domain:
+    ...
+    (*
+        <= nrel_combination: {
+            concept_controller;
+            concept_signal
+        };;
+    *);
+
+<- rrel_key_sc_element:
+    ...
+    (*
+        => nrel_main_idtf:
+            [Опр. (обработка сигнала*)]
+            (* <- lang_ru;; *);;
+        <- definition;;
+        <= nrel_sc_text_translation:
+            ...
+            (*
+                -> rrel_example:
+                    [Обработка сигнала* — бинарное ориентированное отношение, связывающее контроллер с сигналом, который он обрабатывает для выработки управляющего воздействия.]
+                    (* <- lang_ru;; *);;
+            *);;
+        <= nrel_using_constants: {
+            concept_controller;
+            concept_signal
+        };;
+    *);;

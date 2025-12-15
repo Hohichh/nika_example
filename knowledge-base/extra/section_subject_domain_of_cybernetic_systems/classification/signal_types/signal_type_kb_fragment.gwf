@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GWF version="2.0">
+    <staticSector>
+        <node type="node/const/perm/relation" idtf="nrel_note" shapeColor="0" id="346408736" parent="0" left="0" top="0" right="59.2344" bottom="23" textColor="164" text_angle="0" text_font="Times New Roman" font_size="10" x="452.5" y="110.646" haveBus="false" idtf_pos="0">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/general" idtf="temperature_signal" shapeColor="0" id="347361952" parent="0" left="0" top="0" right="111.922" bottom="23" textColor="164" text_angle="0" text_font="Times New Roman" font_size="10" x="301.5" y="188.646" haveBus="false" idtf_pos="3">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/group" idtf="lang_ru" shapeColor="0" id="342106480" parent="0" left="0" top="0" right="50.5938" bottom="23" textColor="164" text_angle="0" text_font="Times New Roman" font_size="10" x="684.5" y="319.646" haveBus="false" idtf_pos="0">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/group" idtf="concept_signal" shapeColor="0" id="343711104" parent="0" left="0" top="0" right="88.1094" bottom="23" textColor="164" text_angle="0" text_font="Times New Roman" font_size="10" x="89.5" y="93.6459" haveBus="false" idtf_pos="3">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/general" idtf="" shapeColor="0" id="348244288" parent="0" x="532.5" y="351.646" haveBus="false" idtf_pos="0">
+            <content type="1" mime_type="content/term" content_visibility="true" file_name=""><![CDATA[Температурный сигнал]]></content>
+        </node>
+        <node type="node/const/perm/general" idtf="" shapeColor="0" id="344906368" parent="0" x="747.5" y="189.646" haveBus="false" idtf_pos="0">
+            <content type="1" mime_type="content/term" content_visibility="true" file_name=""><![CDATA[электрический сигнал, пропорциональный измеряемой температуре. Формируется датчиком температуры и поступает на вход контроллера]]></content>
+        </node>
+        <node type="node/const/perm/group" idtf="concept_wit_entity" shapeColor="0" id="346312176" parent="0" left="0" top="0" right="107.578" bottom="23" textColor="164" text_angle="0" text_font="Times New Roman" font_size="10" x="130.5" y="206.646" haveBus="false" idtf_pos="2">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <node type="node/const/perm/relation" idtf="nrel_main_idtf" shapeColor="0" id="340726096" parent="0" left="0" top="0" right="90.125" bottom="23" textColor="164" text_angle="0" text_font="Times New Roman" font_size="10" x="325.5" y="276.646" haveBus="false" idtf_pos="0">
+            <content type="0" mime_type="" content_visibility="false" file_name=""/>
+        </node>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="0" id="347401888" parent="0" id_b="343711104" id_e="347361952" b_x="89.5" b_y="93.6459" e_x="301.5" e_y="188.646" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="0" id="346718992" parent="0" id_b="342106480" id_e="344906368" b_x="684.5" b_y="319.646" e_x="747.5" e_y="189.646" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/-/perm/orient" idtf="" shapeColor="0" id="346308096" parent="0" id_b="347361952" id_e="348244288" b_x="301.5" b_y="188.646" e_x="532.5" e_y="351.646" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="0" id="340027744" parent="0" id_b="342106480" id_e="348244288" b_x="684.5" b_y="319.646" e_x="532.5" e_y="351.646" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="0" id="335056688" parent="0" id_b="340726096" id_e="346308096" b_x="325.5" b_y="276.646" e_x="0" e_y="0" dotBBalance="0" dotEBalance="0.566445">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="0" id="343942688" parent="0" id_b="346408736" id_e="347695104" b_x="452.5" b_y="110.646" e_x="0" e_y="0" dotBBalance="0" dotEBalance="0.458141">
+            <points/>
+        </pair>
+        <pair type="pair/const/pos/perm/orient/membership" idtf="" shapeColor="0" id="346796400" parent="0" id_b="346312176" id_e="347361952" b_x="130.5" b_y="206.646" e_x="301.5" e_y="188.646" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+        <pair type="pair/const/-/perm/orient" idtf="" shapeColor="0" id="347695104" parent="0" id_b="347361952" id_e="344906368" b_x="301.5" b_y="188.646" e_x="747.5" e_y="189.646" dotBBalance="0" dotEBalance="0">
+            <points/>
+        </pair>
+    </staticSector>
+</GWF>

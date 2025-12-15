@@ -1,0 +1,33 @@
+concept_control_system
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Система управления](* <- lang_ru;; *);
+    [Control system](* <- lang_en;; *);
+
+=> nrel_inclusion:
+    concept_automatic_control_system;
+    concept_adaptive_system;
+    concept_intelligent_control_system;;
+
+concept_control_system
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Система управления)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Control system)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Система управления — это совокупность взаимосвязанных элементов, обеспечивающих целенаправленное воздействие на объект управления для достижения заданных целей.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [A control system is a set of interconnected elements that provide targeted impact on a controlled object to achieve specified goals.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_controller;
+        concept_actuator;
+        concept_sensor
+    };;
+*);;

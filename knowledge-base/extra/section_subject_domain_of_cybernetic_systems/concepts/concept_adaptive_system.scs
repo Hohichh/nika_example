@@ -1,0 +1,27 @@
+concept_adaptive_system
+<- sc_node_class;
+<- class;
+=> nrel_main_idtf:
+    [Адаптивная система](* <- lang_ru;; *);
+    [Adaptive system](* <- lang_en;; *);;
+
+concept_adaptive_system
+<- rrel_key_sc_element: ...
+(*
+    <- sc_definition;;
+    => nrel_main_idtf: [Опр. (Адаптивная система)] (* <- lang_ru;; *);;
+    => nrel_main_idtf: [Def. (Adaptive system)] (* <- lang_en;; *);;
+    <- definition;;
+    <= nrel_sc_text_translation: ...
+        (*
+        -> rrel_example:
+            [Адаптивная система — это система, способная изменять свои параметры или структуру в ответ на изменения внешней среды для поддержания оптимального функционирования.](* <- lang_ru;; *);;
+        -> rrel_example:
+            [An adaptive system is a system capable of changing its parameters or structure in response to environmental changes to maintain optimal functioning.](* <- lang_en;; *);;
+        *);;
+    <= nrel_using_constants:
+    {
+        concept_control_system;
+        concept_feedback
+    };;
+*);;
